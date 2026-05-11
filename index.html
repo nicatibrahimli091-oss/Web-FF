@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <title>Bookmark — A Simple Bookmark Manager</title>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu-top">
+    <img src="./images/logo-bookmark.svg" alt="Bookmark" class="mobile-menu-logo">
+    <button class="mobile-close" id="closeMenu"><img src="./images/icon-close.svg" alt="Close"></button>
+  </div>
+  <ul class="mobile-links">
+    <li><a href="#">Features</a></li>
+    <li><a href="#">Pricing</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+  <a href="#" class="mobile-login-btn">Login</a>
+  <div class="mobile-socials">
+    <a href="#"><img src="./images/icon-facebook.svg" alt="Facebook"></a>
+    <a href="#"><img src="./images/icon-twitter.svg" alt="Twitter"></a>
+  </div>
+</div>
+
+<nav>
+  <div class="container">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo"><img src="./images/logo-bookmark.svg" alt="Bookmark"></a>
+      <ul class="nav-links">
+        <li><a href="#">Features</a></li>
+        <li><a href="#">Pricing</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#" class="nav-login">Login</a></li>
+      </ul>
+      <button class="hamburger" id="openMenu"><img src="./images/icon-hamburger.svg" alt="Menu"></button>
+    </div>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <h1>A Simple Bookmark Manager</h1>
+        <p>A clean and simple interface to organize your favourite websites. Open a new browser tab and see your sites load instantly. Try it for free.</p>
+        <div class="hero-btns">
+          <a href="#" class="btn btn-blue">Get it on Chrome</a>
+          <a href="#" class="btn btn-grey">Get it on Firefox</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="hero-bg-shape"></div>
+        <img src="./images/illustration-hero.svg" alt="Hero illustration">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="features">
+  <div class="container">
+    <div class="section-header">
+      <h2>Features</h2>
+      <p>Our aim is to make it quick and easy for you to access your favourite websites. Your bookmarks sync between your devices so you can access them on the go.</p>
+    </div>
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="0">Simple Bookmarking</button>
+      <button class="tab-btn" data-tab="1">Speedy Searching</button>
+      <button class="tab-btn" data-tab="2">Easy Sharing</button>
+    </div>
+    <div class="tab-panel active" data-panel="0">
+      <div class="tab-content">
+        <div class="tab-illustration"><div class="tab-bg-shape"></div><img src="./images/illustration-features-tab-1.svg" alt="Simple Bookmarking"></div>
+        <div class="tab-text"><h3>Bookmark in one click</h3><p>Organize your bookmarks however you like. Our simple drag-and-drop interface gives you complete control over how you manage your favourite sites.</p><a href="#" class="btn btn-blue">More Info</a></div>
+      </div>
+    </div>
+    <div class="tab-panel" data-panel="1">
+      <div class="tab-content">
+        <div class="tab-illustration"><div class="tab-bg-shape"></div><img src="./images/illustration-features-tab-2.svg" alt="Speedy Searching"></div>
+        <div class="tab-text"><h3>Intelligent search</h3><p>Our powerful search feature will help you find saved sites in no time at all. No need to trawl through all of your bookmarks.</p><a href="#" class="btn btn-blue">More Info</a></div>
+      </div>
+    </div>
+    <div class="tab-panel" data-panel="2">
+      <div class="tab-content">
+        <div class="tab-illustration"><div class="tab-bg-shape"></div><img src="./images/illustration-features-tab-3.svg" alt="Easy Sharing"></div>
+        <div class="tab-text"><h3>Share your bookmarks</h3><p>Easily share your bookmarks and collections with others. Create a shareable link that you can send at the click of a button.</p><a href="#" class="btn btn-blue">More Info</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="extensions">
+  <div class="container">
+    <div class="section-header">
+      <h2>Download the extension</h2>
+      <p>We've got more browsers in the pipeline. Please do let us know if you've got a favourite you'd like us to prioritize.</p>
+    </div>
+    <div class="cards-grid">
+      <div class="card"><img src="./images/logo-chrome.svg" alt="Chrome" class="card-logo"><h3>Add to Chrome</h3><p>Minimum version 62</p><img src="./images/bg-dots.svg" alt="" class="card-dots"><a href="#" class="btn btn-blue">Add &amp; Install Extension</a></div>
+      <div class="card"><img src="./images/logo-firefox.svg" alt="Firefox" class="card-logo"><h3>Add to Firefox</h3><p>Minimum version 55</p><img src="./images/bg-dots.svg" alt="" class="card-dots"><a href="#" class="btn btn-blue">Add &amp; Install Extension</a></div>
+      <div class="card"><img src="./images/logo-opera.svg" alt="Opera" class="card-logo"><h3>Add to Opera</h3><p>Minimum version 46</p><img src="./images/bg-dots.svg" alt="" class="card-dots"><a href="#" class="btn btn-blue">Add &amp; Install Extension</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="container">
+    <div class="section-header">
+      <h2>Frequently Asked Questions</h2>
+      <p>Here are some of our FAQs. If you have any other questions you'd like answered please feel free to email us.</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item"><div class="faq-question"><span>What is Bookmark?</span><svg class="faq-arrow" xmlns="http://www.w3.org/2000/svg" width="18" height="12"><path stroke="#5368DF" stroke-width="3" fill="none" d="M1 1l8 8 8-8"/></svg></div><p class="faq-answer">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce tincidunt justo eget ultricies fringilla. Phasellus blandit ipsum quis quam ornare mattis.</p></div>
+      <div class="faq-item"><div class="faq-question"><span>How can I request a new browser?</span><svg class="faq-arrow" xmlns="http://www.w3.org/2000/svg" width="18" height="12"><path stroke="#5368DF" stroke-width="3" fill="none" d="M1 1l8 8 8-8"/></svg></div><p class="faq-answer">Vivamus luctus eros aliquet convallis ultricies. Mauris augue massa, ultricies non ligula. Suspendisse imperdiet. Vivamus luctus eros aliquet convallis ultricies. Mauris augue massa, ultricies non ligula.</p></div>
+      <div class="faq-item"><div class="faq-question"><span>Is there a mobile app?</span><svg class="faq-arrow" xmlns="http://www.w3.org/2000/svg" width="18" height="12"><path stroke="#5368DF" stroke-width="3" fill="none" d="M1 1l8 8 8-8"/></svg></div><p class="faq-answer">Sed consectetur quam id neque fermentum accumsan. Praesent luctus vestibulum dolor, ut condimentum urna vulputate eget. Cras in ligula quis est pharetra mattis sit amet pharetra purus.</p></div>
+      <div class="faq-item"><div class="faq-question"><span>What about other Chromium browsers?</span><svg class="faq-arrow" xmlns="http://www.w3.org/2000/svg" width="18" height="12"><path stroke="#5368DF" stroke-width="3" fill="none" d="M1 1l8 8 8-8"/></svg></div><p class="faq-answer">Integer condimentum ipsum id imperdiet finibus. Vivamus in placerat mi, at euismod dui. Aliquam vitae neque eget nisl gravida pellentesque non ut velit.</p></div>
+    </div>
+    <div class="faq-cta"><a href="#" class="btn btn-blue">More Info</a></div>
+  </div>
+</section>
+
+<section class="newsletter">
+  <div class="container">
+    <p class="eyebrow">35,000+ already joined</p>
+    <h2>Stay up-to-date with what we're doing</h2>
+    <div class="newsletter-form">
+      <div class="input-wrap" id="inputWrap">
+        <input type="email" id="emailInput" placeholder="Enter your email address">
+        <img src="./images/icon-error.svg" alt="" class="input-error-icon">
+        <p class="input-error-msg">Whoops, make sure it's an email</p>
+      </div>
+      <button class="btn btn-red" id="contactBtn">Contact Us</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <a href="#"><img src="./images/logo-bookmark.svg" alt="Bookmark" class="footer-logo"></a>
+      <ul class="footer-links">
+        <li><a href="#">Features</a></li>
+        <li><a href="#">Pricing</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+      <div class="footer-socials">
+        <a href="#"><img src="./images/icon-facebook.svg" alt="Facebook"></a>
+        <a href="#"><img src="./images/icon-twitter.svg" alt="Twitter"></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="./script.js"></script>
+</body>
+</html>
